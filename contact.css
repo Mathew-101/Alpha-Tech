@@ -1,0 +1,225 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: #f2f2f2;
+    transition: 1s;
+    color: black;
+}
+nav{
+    display: flex;
+    align-items: center;
+    margin-left: 40px;
+    margin-top: 20px;
+    gap: 60px;
+} 
+ul{
+    display: flex;
+    gap: 60px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+ul li{
+list-style: none;
+}
+ul li a{
+    color: #011a41;
+    font-weight: 500;
+    padding: 7px 0;
+    display: block;
+    text-transform: capitalize;
+    text-decoration: none;
+    transition: 1.5s ease-out;
+}
+ul li a i{
+    width: 40px;
+    text-align: center;
+    transition: 1s ease-out;
+}
+ul li:hover a {
+    transform: scale(1.2);
+    color: skyblue;
+    transition: 1s;
+}
+header{
+    height: 80px;
+    width: 100%;
+    background-color: white;
+    top: 0;
+    position: fixed;
+    z-index: 1;
+    border-bottom: skyblue solid;
+    align-items: center;
+    display: flex;
+    animation: dropHeader 1s ease-in-out;
+}
+@keyframes dropHeader {
+from { transform: translateY(-100%); opacity: 0; }
+to { transform: translateY(0); opacity: 1; }
+}
+.p{
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    margin: 20px;
+    color: skyblue;
+}
+.site-footer{
+    margin-top: 50px;
+    background-color: skyblue;
+    color: white;
+    padding: 2rem 1rem;
+    font-size: 0.9rem;
+    animation: drop 2s ease-in;
+}
+@keyframes drop {
+from { transform: translateX(0); opacity: 0; }
+to { transform: translateX(0%); opacity: 1; }
+}
+.footer-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.footer-container div{
+    flex: 1 1 250px;
+}
+.footer-links ul{
+    list-style: none;
+    padding: 0;
+    display: block;
+}
+.footer-links ul li{
+    margin-bottom: 0.5rem;
+}
+.footer-links ul li a{
+    color: white;
+    text-decoration: none;
+    transition: 1s ease-out;
+}
+.footer-links ul li a:hover{
+    color: black;
+    transition: 1s;
+}
+.footer-social a{
+    display: inline-block;
+    margin-right: 1rem;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    transition: 1s ease-out;
+}
+.footer-social a:hover{
+    color: black;
+    transition: 1s;
+}
+.footer-social img{
+    display: flex;
+    gap: 70px;
+    transition: 1s ease-out;
+}
+.footer-social img:hover{
+    transform: scale(1.1);
+    transition: 1s;
+}
+.footer-bottom{
+    text-align: center;
+    border-top: 3px solid black;
+    margin-top: 2rem;
+    padding-top: 1rem;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+.pole{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: snow;
+    margin-top: 30px;
+    font-weight: 500;
+}
+body.dark{
+    background-color: #121212;
+    color: skyblue;
+    transition: 1s;
+}
+
+button{
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    margin-top: 2px;
+    cursor: pointer;
+    background-color: transparent;
+    border-color: skyblue;
+    border-radius: 10px;
+    color: rgb(32, 142, 185);
+    transition: 1s ease-out;
+}
+button:hover{
+    transform: scale(1.1);
+    background-color: skyblue;
+    border-color: white;
+    border-radius: 10px;
+    transition: 1s;
+}
+.hero {
+    height: auto;
+    /* display: flex; */
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 100px;
+    border-radius: 0px 7px 7px 7px;
+    width: 70%;
+    margin-left: 200px;
+
+    background-color: skyblue;
+    color: black;
+    padding: 2rem;
+    animation:Zoom 2s ease-in-out;
+}
+@keyframes Zoom {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+}
+.hero h1 {
+    font-size: 30px;
+    margin-bottom: 1rem;
+}
+.hero p {
+   font-size: 20px;
+}
+.area{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    font-weight: bolder;
+}
+.ear{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    font-weight: bolder;
+}
+.Search{
+    padding: 10px 5px;
+    width: 100px;
+    color: rgb(3, 179, 248);
+    background-color: transparent;
+    border-color: skyblue;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+.num{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    font-weight: bolder;
+}
